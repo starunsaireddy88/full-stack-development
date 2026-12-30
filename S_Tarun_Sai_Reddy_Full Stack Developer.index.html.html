@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#0a0e17">
+<meta name="description" content="S Tarun Sai Reddy — Full Stack Developer portfolio.">
+<title>S Tarun Sai Reddy | Full Stack Developer</title>
+<style>
+:root{--bg:#0a0e17;--panel:#101827;--panel2:#0d1421;--text:#e8eef8;--muted:#94a3b8;--line:#243247;--blue:#65a9ff;--teal:#5eead4;--amber:#fbbf24;--violet:#c4a7ff;--max:1120px}
+*{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:82px}body{margin:0;background:var(--bg);color:var(--text);font:16px/1.7 Inter,ui-sans-serif,system-ui,-apple-system,Segoe UI,sans-serif}a{color:inherit;text-decoration:none}.wrap{width:min(var(--max),calc(100% - 44px));margin:auto}
+header{position:sticky;top:0;z-index:10;background:#0a0e17eF;backdrop-filter:blur(16px);border-bottom:1px solid #ffffff12}.nav{height:72px;display:flex;align-items:center;justify-content:space-between;gap:24px}.brand{font-weight:750;letter-spacing:-.5px;font-size:18px}.brand b{color:var(--teal)}nav{display:flex;gap:25px;color:var(--muted);font-size:13px}nav a:hover,.nav-cta:hover{color:var(--teal)}.nav-cta{border:1px solid #34516a;border-radius:7px;padding:8px 14px;font-size:13px;color:var(--teal)}.menu{display:none;background:none;border:1px solid var(--line);color:var(--text);padding:8px;border-radius:6px}
+.hero{min-height:590px;display:flex;align-items:center;position:relative;overflow:hidden;border-bottom:1px solid #ffffff0d}.hero:before{content:"";position:absolute;inset:0;background-image:linear-gradient(#25334a26 1px,transparent 1px),linear-gradient(90deg,#25334a26 1px,transparent 1px);background-size:48px 48px;mask-image:linear-gradient(to bottom,black,transparent)}.hero:after{content:"";position:absolute;width:440px;height:440px;right:2%;top:8%;background:#2563eb22;filter:blur(90px);border-radius:50%}.hero-inner{position:relative;z-index:1;padding:95px 0 100px;max-width:800px}.eyebrow,.file{font:12px ui-monospace,SFMono-Regular,Consolas,monospace;letter-spacing:1.6px;text-transform:uppercase;color:var(--teal)}h1{font-size:clamp(42px,7vw,76px);line-height:1.06;letter-spacing:-3px;margin:18px 0}.hero p.lead{font-size:18px;color:#aab8cb;max-width:720px}.actions{display:flex;gap:12px;flex-wrap:wrap;margin:28px 0}.btn{display:inline-block;border-radius:7px;padding:11px 17px;font-weight:650;font-size:14px;border:1px solid var(--line)}.primary{background:var(--teal);color:#07121a;border-color:var(--teal)}.ghost:hover{border-color:var(--teal);color:var(--teal)}.status{font-size:13px;color:var(--muted)}.status i{display:inline-block;width:8px;height:8px;border-radius:50%;background:#4ade80;margin-right:9px;box-shadow:0 0 12px #4ade80}
+section{padding:88px 0}.alt{background:var(--panel2);border-block:1px solid #ffffff0b}.file{margin:0 0 10px;color:#8295ae}.heading{font-size:clamp(29px,4vw,40px);letter-spacing:-1.2px;margin:0 0 18px}.sub{color:var(--muted);max-width:650px;margin-top:-8px}.about-grid{display:grid;grid-template-columns:1.5fr .8fr;gap:50px;align-items:center}.about-copy p{color:#b4c0d0}.stats{display:grid;grid-template-columns:repeat(3,1fr);gap:12px}.stat{padding:20px 15px;background:var(--panel);border:1px solid var(--line);border-radius:10px}.stat strong{display:block;font-size:25px;color:var(--teal)}.stat span{font-size:12px;color:var(--muted)}
+.skills{display:grid;grid-template-columns:repeat(4,1fr);gap:15px;margin-top:32px}.skill{background:var(--panel);border:1px solid var(--line);padding:22px;border-radius:10px}.skill h3{font-size:15px;margin:0 0 13px}.skill ul,.tags{list-style:none;padding:0;margin:0}.skill li{color:#aab8cb;font-size:13px;padding:5px 0;border-bottom:1px solid #ffffff0a}.skill li:last-child{border:0}
+.projects{display:grid;grid-template-columns:repeat(2,1fr);gap:16px;margin-top:30px}.project{background:var(--panel);border:1px solid var(--line);padding:24px;border-radius:10px;transition:.2s}.project:hover{transform:translateY(-3px);border-color:#47728e}.project-top{display:flex;justify-content:space-between;color:var(--teal);font:12px ui-monospace,monospace}.project h3{font-size:20px;margin:18px 0 8px}.project p{color:var(--muted);font-size:14px}.tags{display:flex;gap:7px;flex-wrap:wrap;margin-top:17px}.tags li{font-size:11px;color:#b9c8d9;background:#1a2a3d;padding:4px 9px;border-radius:4px}
+.timeline{margin-top:28px;border-left:1px solid #35506a;padding-left:25px}.item{position:relative;padding:0 0 30px}.item:before{content:"";position:absolute;width:9px;height:9px;border-radius:50%;background:var(--teal);left:-30px;top:8px;box-shadow:0 0 12px #5eead455}.item-head{display:flex;justify-content:space-between;gap:15px;flex-wrap:wrap}.item h3{margin:0;font-size:18px}.date{color:var(--teal);font:12px ui-monospace,monospace}.org{color:#c0ccda;margin:5px 0}.item p:last-child{color:var(--muted);font-size:14px;margin:5px 0}
+.contact-grid{display:grid;grid-template-columns:1fr 1fr;gap:35px;margin-top:28px}.terminal{background:#070b12;border:1px solid var(--line);padding:23px;border-radius:10px;font:13px/2 ui-monospace,Consolas,monospace;color:#aab8cb;overflow-wrap:anywhere}.prompt{color:var(--teal)}.terminal a{color:#8bbcff}.form{display:grid;gap:13px}.form label{display:grid;gap:6px;color:#b9c5d4;font-size:13px}.form input,.form textarea{width:100%;background:var(--panel);border:1px solid var(--line);border-radius:6px;padding:12px;color:var(--text);font:inherit}.form input:focus,.form textarea:focus{outline:1px solid var(--teal);border-color:var(--teal)}.form-note{color:var(--teal);font-size:13px;min-height:20px}footer{border-top:1px solid var(--line);padding:22px 0;color:var(--muted);font-size:12px}.foot{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
+@media(max-width:800px){nav{display:none;position:absolute;top:71px;left:0;right:0;background:#0a0e17;padding:18px 24px;flex-direction:column;border-bottom:1px solid var(--line)}nav.open{display:flex}.menu{display:block}.nav-cta{display:none}.about-grid,.contact-grid{grid-template-columns:1fr}.skills{grid-template-columns:repeat(2,1fr)}.hero{min-height:520px}}
+@media(max-width:520px){.wrap{width:min(100% - 30px,var(--max))}section{padding:65px 0}.skills,.projects{grid-template-columns:1fr}.hero-inner{padding:75px 0}.hero p.lead{font-size:16px}h1{letter-spacing:-2px}.stats{gap:7px}.stat{padding:14px 9px}.stat strong{font-size:20px}.stat span{font-size:10px}}
+</style>
+</head>
+<body>
+<header><div class="wrap nav">
+<a class="brand" href="#top"><b>&lt;</b> S Tarun Sai Reddy <b>/&gt;</b></a>
+<nav id="navLinks"><a href="#about">about</a><a href="#skills">skills</a><a href="#projects">projects</a><a href="#experience">experience</a><a href="#contact">contact</a></nav>
+<a class="nav-cta" href="#contact">say hi ↗</a><button class="menu" id="menuBtn" aria-label="Toggle navigation">☰</button>
+</div></header>
+<main>
+<section class="hero" id="top"><div class="wrap"><div class="hero-inner">
+<p class="eyebrow">Full stack developer · AIML student</p>
+<h1>Hi, I'm<br><span style="color:var(--teal)">S Tarun Sai Reddy.</span></h1>
+<p class="lead">I’m interested in building useful web applications and learning how reliable software works across the stack. I enjoy solving problems, exploring new technologies, and turning ideas into clean, practical interfaces.</p>
+<div class="actions"><a class="btn primary" href="#projects">View projects ↓</a><a class="btn ghost" href="#contact">Get in touch</a></div>
+<div class="status"><i></i>Open to learning, collaboration and opportunities</div>
+</div></div></section>
+<section id="about"><div class="wrap"><p class="file">about.js</p><div class="about-grid"><div class="about-copy"><h2 class="heading">About me</h2>
+<p>I’m a B.Tech student in Artificial Intelligence and Machine Learning at M. S. Ramaiah University of Applied Sciences. I’m building my foundations in programming, data structures, databases, and software development.</p>
+<p>I’m especially interested in full stack development, with Java and Spring Boot for backend services and React for frontend experiences. My focus is on writing readable code, understanding the fundamentals, and improving through hands-on projects.</p></div>
+<div class="stats"><div class="stat"><strong>B.Tech</strong><span>Degree</span></div><div class="stat"><strong>AIML</strong><span>Specialization</span></div><div class="stat"><strong>2025–28</strong><span>Study period</span></div></div></div></div></section>
+<section class="alt" id="skills"><div class="wrap"><p class="file">skills.json</p><h2 class="heading">Skills &amp; tools</h2><p class="sub">Technologies and tools to learn, practise, and build with.</p>
+<div class="skills">
+<div class="skill"><h3 style="color:var(--blue)">Backend</h3><ul><li>Java</li><li>Spring Boot</li><li>REST APIs</li><li>Hibernate / JPA</li><li>Python</li></ul></div>
+<div class="skill"><h3 style="color:var(--teal)">Frontend</h3><ul><li>HTML5 &amp; CSS3</li><li>JavaScript</li><li>React</li><li>Responsive design</li><li>Redux / Context API</li></ul></div>
+<div class="skill"><h3 style="color:var(--amber)">Database</h3><ul><li>MySQL</li><li>PostgreSQL</li><li>MongoDB basics</li><li>SQL queries</li></ul></div>
+<div class="skill"><h3 style="color:var(--violet)">Tools &amp; workflow</h3><ul><li>Git &amp; GitHub</li><li>VS Code</li><li>Postman</li><li>Maven</li><li>Docker basics</li></ul></div>
+</div></div></section>
+<section id="projects"><div class="wrap"><p class="file">projects/</p><h2 class="heading">Selected projects</h2><p class="sub">Project examples from the supplied portfolio. Replace descriptions and links with your own verified work before publishing.</p>
+<div class="projects">
+<article class="project"><div class="project-top"><span>01 / WEB APP</span><span>Java · React</span></div><h3>E-Commerce Platform</h3><p>Shopping platform concept with product catalogue, cart, and order management, backed by a Spring Boot REST API and React frontend.</p><ul class="tags"><li>Java</li><li>Spring Boot</li><li>React</li><li>MySQL</li></ul></article>
+<article class="project"><div class="project-top"><span>02 / PRODUCTIVITY</span><span>Java · React</span></div><h3>Task Management App</h3><p>Kanban-style task tracker concept with task boards, authentication, and role-based access.</p><ul class="tags"><li>Java</li><li>Spring Security</li><li>React</li><li>PostgreSQL</li></ul></article>
+<article class="project"><div class="project-top"><span>03 / REAL TIME</span><span>WebSocket</span></div><h3>Real-Time Chat App</h3><p>Chat application concept with rooms and live presence, using Spring Boot on the backend and React on the client.</p><ul class="tags"><li>Java</li><li>WebSocket</li><li>React</li><li>MongoDB</li></ul></article>
+<article class="project"><div class="project-top"><span>04 / FINTECH</span><span>Dashboard</span></div><h3>Personal Finance Tracker</h3><p>Expense tracking concept with category breakdowns and monthly summaries displayed in a dashboard.</p><ul class="tags"><li>Java</li><li>REST API</li><li>React</li><li>Chart.js</li></ul></article>
+</div></div></section>
+<section class="alt" id="experience"><div class="wrap"><p class="file">experience.log</p><h2 class="heading">Education &amp; experience</h2><div class="timeline">
+<div class="item"><div class="item-head"><h3>B.Tech — Artificial Intelligence &amp; Machine Learning</h3><span class="date">2025 — 2028</span></div><p class="org">M. S. Ramaiah University of Applied Sciences</p><p>Building knowledge in programming, data structures, algorithms, databases, and software engineering fundamentals.</p></div>
+<div class="item"><div class="item-head"><h3>Full Stack Development — Learning &amp; Projects</h3><span class="date">Ongoing</span></div><p class="org">Personal learning</p><p>Practising frontend and backend development through guided exercises and project work. Add verified internship or employment details here when applicable.</p></div>
+</div></div></section>
+<section id="contact"><div class="wrap"><p class="file">contact.sh</p><h2 class="heading">Let's connect.</h2><p class="sub">Have a project idea, opportunity, or question? Send a message below.</p>
+<div class="contact-grid"><div class="terminal"><div><span class="prompt">$</span> whoami</div><div style="color:var(--teal)">S Tarun Sai Reddy</div><div><span class="prompt">$</span> cat contact.txt</div><div>email : <a href="mailto:YOUR_EMAIL@example.com">YOUR_EMAIL@example.com</a></div><div>github : <a href="https://github.com/YOUR_USERNAME" target="_blank" rel="noopener">github.com/YOUR_USERNAME</a></div><div>linkedin: <a href="https://www.linkedin.com/" target="_blank" rel="noopener">Add your LinkedIn profile</a></div><p style="color:#64748b;margin:10px 0 0">Replace the sample contact links with your own details.</p></div>
+<form class="form" id="contactForm"><label>Your name<input name="name" placeholder="Your name" required></label><label>Email address<input type="email" name="email" placeholder="you@example.com" required></label><label>Message<textarea name="message" rows="4" placeholder="What would you like to discuss?" required></textarea></label><button class="btn primary" type="submit">Prepare email ↗</button><p class="form-note" id="formNote"></p></form>
+</div></div></section>
+</main>
+<footer><div class="wrap foot"><span>© <span id="year"></span> S Tarun Sai Reddy</span><span>Built with HTML, CSS &amp; JavaScript</span></div></footer>
+<script>
+document.getElementById('year').textContent=new Date().getFullYear();
+const menuBtn=document.getElementById('menuBtn'),nav=document.getElementById('navLinks');
+menuBtn.addEventListener('click',()=>nav.classList.toggle('open'));
+nav.querySelectorAll('a').forEach(a=>a.addEventListener('click',()=>nav.classList.remove('open')));
+document.getElementById('contactForm').addEventListener('submit',e=>{
+ e.preventDefault();const f=new FormData(e.currentTarget);
+ const recipient='YOUR_EMAIL@example.com';
+ if(recipient==='YOUR_EMAIL@example.com'){document.getElementById('formNote').textContent='Please replace YOUR_EMAIL@example.com in the HTML with your email address to enable message sending.';return;}
+ const subject=encodeURIComponent('Portfolio contact from '+f.get('name'));
+ const body=encodeURIComponent('Name: '+f.get('name')+'\nEmail: '+f.get('email')+'\n\n'+f.get('message'));
+ window.location.href='mailto:'+recipient+'?subject='+subject+'&body='+body;
+});
+</script>
+</body></html>
